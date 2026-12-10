@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mosaik — Actualités, portraits, musique, cinéma et culture</title>
+  <meta name="description" content="Mosaik : actualités, portraits, musique, style, cinéma, culture, vidéos à la demande, services et réalisations.">
+  <meta property="og:title" content="Mosaik">
+  <meta property="og:description" content="Actualités, portraits, musique, style, cinéma, culture et vidéos à la demande.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero" id="hero" aria-label="À la une"></section>
+
+    <div class="wrap">
+      <div class="stats reveal" id="stats"></div>
+
+      <section class="section reveal" id="rubriques">
+        <div class="section-head">
+          <div>
+            <span class="pill">Nos rubriques</span>
+            <h2>Une sélection dans chaque rubrique</h2>
+          </div>
+          <p class="muted">Cliquez sur une rubrique pour découvrir sa sélection.</p>
+        </div>
+        <div class="acc" id="acc"></div>
+      </section>
+
+      <section class="section reveal" id="derniers-articles">
+        <div class="section-head">
+          <div>
+            <span class="pill">Derniers articles</span>
+            <h2>Ce qui vient d’être publié</h2>
+          </div>
+          <div class="arrows">
+            <button type="button" id="latest-prev" aria-label="Articles précédents"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></button>
+            <button type="button" id="latest-next" aria-label="Articles suivants"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+          </div>
+        </div>
+        <div class="latest">
+          <div class="track" id="latest-track"></div>
+          <aside class="mag" id="mag-box" aria-label="Magazine du mois"></aside>
+        </div>
+      </section>
+
+      <section class="section reveal" id="videos">
+        <div class="section-head">
+          <div>
+            <span class="pill">Vidéos</span>
+            <h2>Dernières vidéos</h2>
+          </div>
+          <a href="videos.html">Toutes les vidéos <svg class="ic ic-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="grid grid-3" id="latest-videos"></div>
+      </section>
+
+      <section class="section reveal" id="services">
+        <div class="section-head">
+          <div>
+            <span class="pill">Nos services</span>
+            <h2>Ce que nous faisons</h2>
+          </div>
+          <a href="services.html">Tous nos services <svg class="ic ic-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="grid grid-4" id="services-list"></div>
+      </section>
+
+      <section class="section reveal" id="realisations">
+        <div class="section-head">
+          <div>
+            <span class="pill">Nos réalisations</span>
+            <h2>Quelques productions récentes</h2>
+          </div>
+          <a href="realisations.html">Toutes nos réalisations <svg class="ic ic-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="grid grid-3" id="works"></div>
+      </section>
+
+      <section class="section reveal" id="partenaires">
+        <div class="section-head">
+          <div>
+            <span class="pill">Nos partenaires</span>
+            <h2>Ils nous font confiance</h2>
+          </div>
+        </div>
+        <div class="marquee">
+          <div class="marquee-track" id="partners"></div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="newsletter">
+        <div class="news">
+          <div>
+            <span class="pill">Newsletter</span>
+            <h2>Recevez les nouvelles de Mosaik</h2>
+            <p>Les articles, vidéos et sélections de la semaine, directement dans votre boîte mail.</p>
+          </div>
+          <form class="news-form" id="news-form">
+            <input type="email" name="email" required placeholder="Votre adresse e-mail" aria-label="Adresse e-mail">
+            <label class="check">
+              <input type="checkbox" name="consent" required>
+              <span>J’accepte de recevoir la newsletter de Mosaik. Lire la <a href="confidentialite.html">politique de confidentialité</a>.</span>
+            </label>
+            <button class="btn btn-lime" type="submit">S’abonner <svg class="ic ic-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+            <p class="news-msg" id="news-msg" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section reveal" id="meteo">
+        <div class="section-head">
+          <div>
+            <span class="pill">Météo</span>
+            <h2>Aujourd’hui à Kolwezi</h2>
+          </div>
+        </div>
+        <div data-weather="detail" style="max-width:420px"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
