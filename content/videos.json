@@ -1,0 +1,22 @@
+{
+  "items": [
+    { "id": "video-portrait-parcours", "title": "Un parcours hors du commun, raconté en quelques minutes", "category": "m-people", "date": "2026-11-24", "video_url": "", "description": "Le portrait vidéo d’une personnalité de la région." },
+    { "id": "video-coulisses-tournage", "title": "Les coulisses d’un tournage local, du repérage au montage", "category": "m-people", "date": "2026-11-09", "video_url": "", "description": "Une immersion dans la fabrication d’un reportage." },
+    { "id": "video-clip-coulisses", "title": "Les coulisses du clip afrobeat tourné en plein air", "category": "m-musik", "date": "2026-11-25", "video_url": "", "description": "Le making-of du clip de la saison." },
+    { "id": "video-session-acoustique", "title": "Session acoustique : trois titres en version dépouillée", "category": "m-musik", "date": "2026-11-13", "video_url": "", "description": "Trois morceaux joués sans artifices." },
+    { "id": "video-defi-viral", "title": "Le défi qui fait le tour de la ville", "category": "m-buzz", "date": "2026-11-23", "video_url": "", "description": "Les meilleures reprises du week-end." },
+    { "id": "video-insolite-nuit", "title": "La vidéo insolite qui a surpris tout le monde", "category": "m-buzz", "date": "2026-11-06", "video_url": "", "description": "Une séquence filmée au hasard, devenue virale." },
+    { "id": "video-reportage-centre", "title": "Le point sur les travaux du centre-ville", "category": "m-actualites", "date": "2026-11-26", "video_url": "", "description": "Reportage sur l’avancement des chantiers." },
+    { "id": "video-vox-pop", "title": "Que pensent les habitants des changements à venir ?", "category": "m-actualites", "date": "2026-11-15", "video_url": "", "description": "Des avis recueillis dans la rue." },
+    { "id": "video-look-semaine", "title": "Trois tenues pour toute la semaine", "category": "m-style", "date": "2026-11-21", "video_url": "", "description": "Des idées de looks faciles à reproduire." },
+    { "id": "video-tuto-foulard", "title": "Nouer un foulard en moins d’une minute", "category": "m-style", "date": "2026-11-04", "video_url": "", "description": "Un tuto pas à pas." },
+    { "id": "video-bande-annonce", "title": "La bande-annonce de la série congolaise de la saison", "category": "m-screen", "date": "2026-11-22", "video_url": "", "description": "Premier aperçu de la nouvelle fiction." },
+    { "id": "video-extrait-scene", "title": "L’extrait de la scène qui a tout changé", "category": "m-screen", "date": "2026-11-11", "video_url": "", "description": "Un passage clé, sans spoiler la suite." },
+    { "id": "video-visite-expo", "title": "Visite de l’exposition artisanale en images", "category": "m-culture", "date": "2026-11-17", "video_url": "", "description": "Un parcours filmé dans les salles." },
+    { "id": "video-memoire-anciens", "title": "Les souvenirs des anciens de la cité", "category": "m-culture", "date": "2026-11-01", "video_url": "", "description": "Témoignages recueillis pour la mémoire collective." },
+    { "id": "video-interview-entrepreneur", "title": "Un entrepreneur répond à nos questions", "category": "m-interview", "date": "2026-11-19", "video_url": "", "description": "Un entretien filmé en studio." },
+    { "id": "video-conseils-championne", "title": "Les conseils d’une championne à la relève", "category": "m-interview", "date": "2026-11-08", "video_url": "", "description": "Discipline, travail et persévérance." },
+    { "id": "video-enquete-jeunesse", "title": "Enquête : la jeunesse face au numérique", "category": "m-magazine", "date": "2026-11-27", "video_url": "", "description": "Un format long sur les usages des jeunes." },
+    { "id": "video-documentaire-code", "title": "Apprendre à coder en région, en documentaire court", "category": "m-magazine", "date": "2026-11-03", "video_url": "", "description": "Le parcours de jeunes apprenants." }
+  ]
+}

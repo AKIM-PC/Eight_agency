@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "id": "articles", "title": "Articles et dossiers", "icon": "newspaper", "description": "Portraits, reportages et dossiers de fond." },
+    { "id": "videos", "title": "Vidéos et podcasts", "icon": "clapperboard", "description": "Vidéos à la demande, clips et émissions." },
+    { "id": "evenements", "title": "Couverture d'événements", "icon": "ticket", "description": "Festivals, concerts et sorties culturelles." },
+    { "id": "entretiens", "title": "Entretiens", "icon": "mic", "description": "Rencontres avec des artistes, des entrepreneurs et des acteurs locaux." }
+  ]
+}

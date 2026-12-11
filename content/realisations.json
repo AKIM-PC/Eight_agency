@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "clip-lumiere-quartier",
+      "title": "Clip « Lumière de quartier »",
+      "client": "Artiste local",
+      "date": "2026-10-01",
+      "image": "https://picsum.photos/seed/mozaik-r1/900/900",
+      "description": "Tournage en plein air en deux jours.",
+      "url": ""
+    },
+    {
+      "id": "documentaire-cites-minieres",
+      "title": "Documentaire sur les cités minières",
+      "client": "Association culturelle",
+      "date": "2026-08-15",
+      "image": "https://picsum.photos/seed/mozaik-r2/900/900",
+      "description": "Témoignages d'anciens habitants.",
+      "url": ""
+    },
+    {
+      "id": "reportage-festival-courts",
+      "title": "Reportage du festival de courts-métrages",
+      "client": "Festival régional",
+      "date": "2026-06-20",
+      "image": "https://picsum.photos/seed/mozaik-r3/900/900",
+      "description": "Trois jours de projections et de débats.",
+      "url": ""
+    }
+  ]
+}
