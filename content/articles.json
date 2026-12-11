@@ -1,18 +1,20 @@
 {
   "items": [
     {
-      "id": "portrait-entrepreneure-kolwezi",
-      "title": "Portrait : une entrepreneure qui fait vivre le commerce local",
+      "id": "portrait-culture-lualaba",
+      "title": "Jean pie lay lay sacré aux zikomo awards 2026",
       "category": "m-people",
-      "date": "2026-11-26",
+      "date": "2026-12-11",
       "author": "Rédaction Mosaik",
-      "image": "https://picsum.photos/seed/mozaik-1/1200/675",
-      "excerpt": "À Kolwezi, elle fait travailler une dizaine de couturiers et vend jusqu’à Lubumbashi.",
-      "body": "Installée depuis cinq ans à Kolwezi, elle a commencé avec une seule machine à coudre. Aujourd’hui, son atelier fait travailler une dizaine de couturiers.\n\nSes créations sont vendues en ligne et dans des boutiques partenaires. Le plus difficile, selon elle, reste de trouver des tissus de qualité sur place.",
+      "image": "/uploads/IMG-20261210-WA0043.jpg",
+      "excerpt": "Le journaliste culturel Jean Pie Lay Lay vient de décrocher une distinction aux Zikomo Awards édition 2026, grâce à son émission phare Celebrity Talk.",
+      "body": "À travers cette distinction, il a représenté la RDC dans sa catégorie, avec une fierté particulière pour la province du Lualaba.\nCette reconnaissance vient saluer son engagement, sa passion pour le journalisme culturel et son travail de valorisation des talents. Toutes nos félicitations à Jean Pie Lay Lay \nQue cette distinction soit une motivation supplémentaire pour aller encore plus loin et porter toujours plus haut les couleurs de la RDC et du Lualaba.",
       "tags": [
         "entrepreneuriat",
-        "mode",
-        "Kolwezi"
+        "culture",
+        "Kolwezi",
+        "zikomo",
+        "awards"
       ],
       "featured": true,
       "magazine_mois": false
