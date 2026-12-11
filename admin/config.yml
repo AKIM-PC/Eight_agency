@@ -3,10 +3,8 @@
 
 backend:
   name: github
-  repo: VOTRE-COMPTE/mosaik                      # à remplacer
+  repo: AKIM-PC/mosaik                     # à remplacer
   branch: main
-  base_url: https://VOTRE-AUTH.workers.dev       # service d'authentification GitHub (voir README)
-  auth_endpoint: auth
 
 media_folder: "uploads"
 public_folder: "/uploads"
