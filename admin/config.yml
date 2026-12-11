@@ -1,148 +1,148 @@
-# Modèle de contenu Mosaik pour Sveltia CMS.
-# Les valeurs de « Rubrique » doivent rester identiques à CATEGORIES dans js/app.js.
-
-backend:
-  name: github
-  repo: AKIM-PC/mosaik                     # à remplacer
-  branch: main
-
-media_folder: "uploads"
-public_folder: "/uploads"
-
-site_url: https://mosaik-ceb.pages.dev/               # à remplacer
+backend: {name: github, repo: AKIM-PC/mosaik, branch: main}
+media_folder: uploads
+public_folder: /uploads
+site_url: https://mosaik-ceb.pages.dev/
 display_url: https://mosaik-ceb.pages.dev/
 locale: fr
-
 collections:
-  - name: "articles"
-    label: "Articles"
-    file: "content/articles.json"
-    format: "json"
+- name: articles
+  label: Articles
+  files:
+  - name: articles
+    label: Articles
+    file: content/articles.json
     fields:
-      - label: "Articles"
-        name: "items"
-        widget: "list"
-        label_singular: "Article"
-        summary: "{{title}}"
-        fields:
-          - { label: "Identifiant unique", name: "id", widget: "string", hint: "Sans espaces ni accents, ex. concert-kinshasa-2026" }
-          - { label: "Titre", name: "title", widget: "string" }
-          - label: "Rubrique"
-            name: "category"
-            widget: "select"
-            options:
-              - { label: "M.People", value: "m-people" }
-              - { label: "M.Musik", value: "m-musik" }
-              - { label: "M.Buzz", value: "m-buzz" }
-              - { label: "M.Actualites", value: "m-actualites" }
-              - { label: "M.Style", value: "m-style" }
-              - { label: "M.Screen", value: "m-screen" }
-              - { label: "M.Culture", value: "m-culture" }
-              - { label: "M.Interview", value: "m-interview" }
-              - { label: "M.Magazine", value: "m-magazine" }
-          - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
-          - { label: "Auteur", name: "author", widget: "string", required: false, default: "Rédaction Mosaik" }
-          - { label: "Image d'illustration", name: "image", widget: "image", required: false, hint: "Photo du haut de l'accueil, de la rubrique et de l'encart Magazine. Affichée en vignette mozaïque" }
-          - { label: "Chapô", name: "excerpt", widget: "text", hint: "Résumé d'une ou deux phrases" }
-          - { label: "Texte", name: "body", widget: "text", hint: "Une ligne vide = nouveau paragraphe" }
-          - { label: "Mots-clés", name: "tags", widget: "list", required: false }
-          - { label: "À la une (accueil)", name: "featured", widget: "boolean", default: false, hint: "Coché : apparaît dans le carrousel du haut de l'accueil (3 affichés)" }
-          - { label: "Magazine du mois", name: "magazine_mois", widget: "boolean", default: false, hint: "Coché : apparaît dans l'encart « Magazine du mois ». Un seul à la fois de préférence" }
-
-  - name: "videos"
-    label: "Vidéos"
-    file: "content/videos.json"
-    format: "json"
+    - label: Articles
+      name: items
+      widget: list
+      label_singular: Article
+      summary: '{{title}}'
+      fields:
+      - {label: Identifiant unique, name: id, widget: string, hint: 'Sans espaces ni accents, ex. concert-kinshasa-2026'}
+      - {label: Titre, name: title, widget: string}
+      - label: Rubrique
+        name: category
+        widget: select
+        options:
+        - {label: M.People, value: m-people}
+        - {label: M.Musik, value: m-musik}
+        - {label: M.Buzz, value: m-buzz}
+        - {label: M.Actualites, value: m-actualites}
+        - {label: M.Style, value: m-style}
+        - {label: M.Screen, value: m-screen}
+        - {label: M.Culture, value: m-culture}
+        - {label: M.Interview, value: m-interview}
+        - {label: M.Magazine, value: m-magazine}
+      - {label: Date, name: date, widget: datetime, date_format: YYYY-MM-DD, time_format: false, format: YYYY-MM-DD}
+      - {label: Auteur, name: author, widget: string, required: false, default: Rédaction Mosaik}
+      - {label: Image d'illustration, name: image, widget: image, required: false, hint: 'Photo du haut de l''accueil, de la rubrique et de l''encart Magazine. Affichée en vignette mozaïque'}
+      - {label: Chapô, name: excerpt, widget: text, hint: Résumé d'une ou deux phrases}
+      - {label: Texte, name: body, widget: text, hint: Une ligne vide = nouveau paragraphe}
+      - {label: Mots-clés, name: tags, widget: list, required: false}
+      - {label: À la une (accueil), name: featured, widget: boolean, default: false, hint: 'Coché : apparaît dans le carrousel du haut de l''accueil (3 affichés)'}
+      - {label: Magazine du mois, name: magazine_mois, widget: boolean, default: false, hint: 'Coché : apparaît dans l''encart « Magazine du mois ». Un seul à la fois de préférence'}
+- name: videos
+  label: Vidéos
+  files:
+  - name: videos
+    label: Vidéos
+    file: content/videos.json
     fields:
-      - label: "Vidéos"
-        name: "items"
-        widget: "list"
-        label_singular: "Vidéo"
-        summary: "{{title}}"
-        fields:
-          - { label: "Identifiant unique", name: "id", widget: "string", hint: "Sans espaces ni accents, ex. reportage-marche-2026" }
-          - { label: "Titre", name: "title", widget: "string" }
-          - label: "Rubrique"
-            name: "category"
-            widget: "select"
-            options:
-              - { label: "M.People", value: "m-people" }
-              - { label: "M.Musik", value: "m-musik" }
-              - { label: "M.Buzz", value: "m-buzz" }
-              - { label: "M.Actualites", value: "m-actualites" }
-              - { label: "M.Style", value: "m-style" }
-              - { label: "M.Screen", value: "m-screen" }
-              - { label: "M.Culture", value: "m-culture" }
-              - { label: "M.Interview", value: "m-interview" }
-              - { label: "M.Magazine", value: "m-magazine" }
-          - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
-          - { label: "Image d'illustration", name: "image", widget: "image", required: false, hint: "Facultatif. Si vide, la miniature YouTube est utilisée" }
-          - { label: "Lien de la vidéo ou du podcast", name: "video_url", widget: "string", required: false, hint: "Lien YouTube non répertorié (youtu.be/… ou youtube.com/watch?v=…), ou lien direct vers un fichier .mp4 ou .mp3" }
-          - { label: "Description", name: "description", widget: "text" }
-          - { label: "À la une (accueil)", name: "featured", widget: "boolean", default: false, hint: "Coché : apparaît dans le carrousel du haut de l'accueil" }
-          - { label: "Magazine du mois", name: "magazine_mois", widget: "boolean", default: false, hint: "Coché : apparaît dans l'encart « Magazine du mois »" }
-
-  - name: "services"
-    label: "Nos services"
-    file: "content/services.json"
-    format: "json"
+    - label: Vidéos
+      name: items
+      widget: list
+      label_singular: Vidéo
+      summary: '{{title}}'
+      fields:
+      - {label: Identifiant unique, name: id, widget: string, hint: 'Sans espaces ni accents, ex. reportage-marche-2026'}
+      - {label: Titre, name: title, widget: string}
+      - label: Rubrique
+        name: category
+        widget: select
+        options:
+        - {label: M.People, value: m-people}
+        - {label: M.Musik, value: m-musik}
+        - {label: M.Buzz, value: m-buzz}
+        - {label: M.Actualites, value: m-actualites}
+        - {label: M.Style, value: m-style}
+        - {label: M.Screen, value: m-screen}
+        - {label: M.Culture, value: m-culture}
+        - {label: M.Interview, value: m-interview}
+        - {label: M.Magazine, value: m-magazine}
+      - {label: Date, name: date, widget: datetime, date_format: YYYY-MM-DD, time_format: false, format: YYYY-MM-DD}
+      - {label: Image d'illustration, name: image, widget: image, required: false, hint: 'Facultatif. Si vide, la miniature YouTube est utilisée'}
+      - {label: Lien de la vidéo ou du podcast, name: video_url, widget: string, required: false, hint: 'Lien YouTube non répertorié (youtu.be/… ou youtube.com/watch?v=…), ou lien direct vers un fichier
+          .mp4 ou .mp3'}
+      - {label: Description, name: description, widget: text}
+      - {label: À la une (accueil), name: featured, widget: boolean, default: false, hint: 'Coché : apparaît dans le carrousel du haut de l''accueil'}
+      - {label: Magazine du mois, name: magazine_mois, widget: boolean, default: false, hint: 'Coché : apparaît dans l''encart « Magazine du mois »'}
+- name: services
+  label: Nos services
+  files:
+  - name: services
+    label: Nos services
+    file: content/services.json
     fields:
-      - label: "Services"
-        name: "items"
-        widget: "list"
-        label_singular: "Service"
-        summary: "{{title}}"
-        fields:
-          - { label: "Titre", name: "title", widget: "string" }
-          - { label: "Icône", name: "icon", widget: "string", required: false, hint: "Nom d’icône Lucide, ex. newspaper, clapperboard, ticket ou mic (liste dans le README)" }
-          - { label: "Description", name: "description", widget: "text" }
-
-  - name: "realisations"
-    label: "Nos réalisations"
-    file: "content/realisations.json"
-    format: "json"
+    - label: Services
+      name: items
+      widget: list
+      label_singular: Service
+      summary: '{{title}}'
+      fields:
+      - {label: Titre, name: title, widget: string}
+      - {label: Icône, name: icon, widget: string, required: false, hint: 'Nom d’icône Lucide, ex. newspaper, clapperboard, ticket ou mic (liste dans le README)'}
+      - {label: Description, name: description, widget: text}
+- name: realisations
+  label: Nos réalisations
+  files:
+  - name: realisations
+    label: Nos réalisations
+    file: content/realisations.json
     fields:
-      - label: "Réalisations"
-        name: "items"
-        widget: "list"
-        label_singular: "Réalisation"
-        summary: "{{title}}"
-        fields:
-          - { label: "Identifiant unique", name: "id", widget: "string", hint: "Sans espaces ni accents, ex. clip-quartier-2026" }
-          - { label: "Titre", name: "title", widget: "string" }
-          - { label: "Client ou partenaire", name: "client", widget: "string", required: false }
-          - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
-          - { label: "Image", name: "image", widget: "image", required: false, hint: "Carré de préférence" }
-          - { label: "Description", name: "description", widget: "text", required: false }
-          - { label: "Lien (facultatif)", name: "url", widget: "string", required: false, hint: "Lien vers la vidéo ou la page de la réalisation" }
-
-  - name: "partenaires"
-    label: "Nos partenaires"
-    file: "content/partenaires.json"
-    format: "json"
+    - label: Réalisations
+      name: items
+      widget: list
+      label_singular: Réalisation
+      summary: '{{title}}'
+      fields:
+      - {label: Identifiant unique, name: id, widget: string, hint: 'Sans espaces ni accents, ex. clip-quartier-2026'}
+      - {label: Titre, name: title, widget: string}
+      - {label: Client ou partenaire, name: client, widget: string, required: false}
+      - {label: Date, name: date, widget: datetime, date_format: YYYY-MM-DD, time_format: false, format: YYYY-MM-DD}
+      - {label: Image, name: image, widget: image, required: false, hint: Carré de préférence}
+      - {label: Description, name: description, widget: text, required: false}
+      - {label: Lien (facultatif), name: url, widget: string, required: false, hint: Lien vers la vidéo ou la page de la réalisation}
+- name: partenaires
+  label: Nos partenaires
+  files:
+  - name: partenaires
+    label: Nos partenaires
+    file: content/partenaires.json
     fields:
-      - label: "Partenaires"
-        name: "items"
-        widget: "list"
-        label_singular: "Partenaire"
-        summary: "{{name}}"
-        fields:
-          - { label: "Nom", name: "name", widget: "string" }
-          - { label: "Logo", name: "logo", widget: "image", required: false, hint: "Logo sur fond transparent de préférence. Sans logo, le nom s'affiche" }
-          - { label: "Site du partenaire", name: "url", widget: "string", required: false }
-
-  - name: "site"
-    label: "Paramètres du site"
-    file: "content/site.json"
-    format: "json"
+    - label: Partenaires
+      name: items
+      widget: list
+      label_singular: Partenaire
+      summary: '{{name}}'
+      fields:
+      - {label: Nom, name: name, widget: string}
+      - {label: Logo, name: logo, widget: image, required: false, hint: 'Logo sur fond transparent de préférence. Sans logo, le nom s''affiche'}
+      - {label: Site du partenaire, name: url, widget: string, required: false}
+- name: site
+  label: Paramètres du site
+  files:
+  - name: site
+    label: Paramètres du site
+    file: content/site.json
     fields:
-      - { label: "Slogan", name: "tagline", widget: "string", required: false }
-      - { label: "Ville (météo)", name: "city", widget: "string" }
-      - { label: "Pays", name: "country", widget: "string", required: false }
-      - { label: "Latitude", name: "latitude", widget: "number", value_type: "float", hint: "Ex. -10.7167 pour Kolwezi" }
-      - { label: "Longitude", name: "longitude", widget: "number", value_type: "float", hint: "Ex. 25.4667 pour Kolwezi" }
-      - { label: "Newsletter : lien d'inscription", name: "newsletter_url", widget: "string", required: false, hint: "Lien fourni par votre outil d'envoi (Brevo, Mailchimp, Buttondown…). Vide = message « bientôt disponible »" }
-      - { label: "Instagram", name: "instagram", widget: "string", required: false, hint: "Lien complet du profil" }
-      - { label: "Facebook", name: "facebook", widget: "string", required: false, hint: "Lien complet de la page" }
-      - { label: "TikTok", name: "tiktok", widget: "string", required: false, hint: "Lien complet du profil" }
-      - { label: "YouTube", name: "youtube", widget: "string", required: false, hint: "Lien complet de la chaîne" }
+    - {label: Slogan, name: tagline, widget: string, required: false}
+    - {label: Ville (météo), name: city, widget: string}
+    - {label: Pays, name: country, widget: string, required: false}
+    - {label: Latitude, name: latitude, widget: number, value_type: float, hint: Ex. -10.7167 pour Kolwezi}
+    - {label: Longitude, name: longitude, widget: number, value_type: float, hint: Ex. 25.4667 pour Kolwezi}
+    - {label: 'Newsletter : lien d''inscription', name: newsletter_url, widget: string, required: false, hint: 'Lien fourni par votre outil d''envoi (Brevo, Mailchimp, Buttondown…). Vide = message « bientôt
+        disponible »'}
+    - {label: Instagram, name: instagram, widget: string, required: false, hint: Lien complet du profil}
+    - {label: Facebook, name: facebook, widget: string, required: false, hint: Lien complet de la page}
+    - {label: TikTok, name: tiktok, widget: string, required: false, hint: Lien complet du profil}
+    - {label: YouTube, name: youtube, widget: string, required: false, hint: Lien complet de la chaîne}
